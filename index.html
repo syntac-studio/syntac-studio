@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syntac Studio — Arabic & Egyptian Localization Studio</title>
+  <meta name="description" content="Syntac Studio specializes in AI & EdTech video localization, Arabic UI/UX transcreation, and rigorous RTL quality assurance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Syntac Studio Home">
+        <span class="brand-mark">S</span>
+        <span class="brand-text">Syntac <strong>Studio</strong></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#work" data-i18n="nav_work">Work</a>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#standard" data-i18n="nav_standard">QA Standard</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Switch Language">
+          عربي
+        </button>
+        <a href="#contact" class="btn btn-sm btn-primary" data-i18n="nav_cta">Start a Project</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge" data-i18n="hero_badge">Arabic &amp; Egyptian Localization Studio</span>
+          <h1 data-i18n="hero_title">
+            We build meaning across languages — not word-for-word translations.
+          </h1>
+          <p class="hero-sub" data-i18n="hero_sub">
+            Syntac Studio helps global AI, EdTech, and SaaS teams reach Arabic audiences through natural video transcreation, culturally adapted UI/UX, and zero-defect RTL quality assurance.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary" data-i18n="hero_cta_work">Watch Localized Samples</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="hero_cta_audit">Request a Localization Audit</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>EN → AR</strong>
+              <span data-i18n="metric_1">MSA &amp; Egyptian Arabic</span>
+            </div>
+            <div class="metric">
+              <strong>RTL / BiDi</strong>
+              <span data-i18n="metric_2">UI &amp; Motion-Graphics QA</span>
+            </div>
+            <div class="metric">
+              <strong>AI &amp; EdTech</strong>
+              <span data-i18n="metric_3">Domain-Specialized</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Work / Video Showreel -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="work_kicker">Portfolio</span>
+          <h2 data-i18n="work_title">Localized Video Samples</h2>
+          <p class="section-desc" data-i18n="work_desc">
+            Full-cycle Arabic &amp; Egyptian transcreation — script adaptation, on-screen RTL motion graphics, synced karaoke captions, and natural voiceover.
+          </p>
+        </div>
+
+        <div class="work-grid">
+          <!-- Video 1 -->
+          <article class="work-card">
+            <div class="video-wrap" data-yt-slot="v1">
+              <video controls preload="metadata" playsinline>
+                <source src="videos/intro-ai-fluency.mp4" type="video/mp4" />
+                Your browser does not support HTML5 video.
+              </video>
+            </div>
+            <div class="work-body">
+              <div class="tags">
+                <span class="tag">EdTech</span>
+                <span class="tag">Transcreation</span>
+                <span class="tag">Motion RTL</span>
+              </div>
+              <h3 data-i18n="v1_title">Introduction to AI Fluency</h3>
+              <p data-i18n="v1_desc">
+                Adapted an AI literacy course into natural Egyptian Arabic with localized mobile UI examples, bilingual key terms, and synchronized Arabic captions.
+              </p>
+              <span class="attribution" data-i18n="v_attr">
+                Educational adaptation based on open-licensed AI Fluency material (CC BY-NC-SA 4.0). Independent studio showcase.
+              </span>
+            </div>
+          </article>
+
+          <!-- Video 2 -->
+          <article class="work-card">
+            <div class="video-wrap" data-yt-slot="v2">
+              <video controls preload="metadata" playsinline>
+                <source src="videos/what-is-ai.mp4" type="video/mp4" />
+                Your browser does not support HTML5 video.
+              </video>
+            </div>
+            <div class="work-body">
+              <div class="tags">
+                <span class="tag">Voiceover</span>
+                <span class="tag">Subtitling (.SRT)</span>
+                <span class="tag">AI Basics</span>
+              </div>
+              <h3 data-i18n="v2_title">What Is AI? — Explained in Arabic</h3>
+              <p data-i18n="v2_desc">
+                Complex technical concepts simplified for everyday Arabic learners through culturally familiar metaphors, balanced pacing, and crisp audio mixing.
+              </p>
+              <span class="attribution" data-i18n="v_attr">
+                Educational adaptation based on open-licensed AI Fluency material (CC BY-NC-SA 4.0). Independent studio showcase.
+              </span>
+            </div>
+          </article>
+
+          <!-- Video 3 -->
+          <article class="work-card">
+            <div class="video-wrap" data-yt-slot="v3">
+              <video controls preload="metadata" playsinline>
+                <source src="videos/ai-fluency-framework.mp4" type="video/mp4" />
+                Your browser does not support HTML5 video.
+              </video>
+            </div>
+            <div class="work-body">
+              <div class="tags">
+                <span class="tag">AI Concepts</span>
+                <span class="tag">Visual Localization</span>
+                <span class="tag">QA</span>
+              </div>
+              <h3 data-i18n="v3_title">Who Is Anthropic? &amp; AI Fluency</h3>
+              <p data-i18n="v3_desc">
+                End-to-end localization of visual metaphors, bilingual terminology frameworks, and multi-platform exports (16:9 YouTube &amp; 9:16 Reels).
+              </p>
+              <span class="attribution" data-i18n="v_attr">
+                Educational adaptation based on open-licensed AI Fluency material (CC BY-NC-SA 4.0). Independent studio showcase.
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="srv_kicker">Capabilities</span>
+          <h2 data-i18n="srv_title">What Syntac Studio Delivers</h2>
+          <p class="section-desc" data-i18n="srv_desc">
+            Precision linguistic craft designed for tech products, learning platforms, and global agencies.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="srv-num">01</div>
+            <h3 data-i18n="s1_title">EdTech &amp; Video Localization</h3>
+            <p data-i18n="s1_desc">
+              Script transcreation, Arabic voiceover direction, on-screen UI/visual adaptation, and frame-accurate `.SRT` subtitling.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="srv-num">02</div>
+            <h3 data-i18n="s2_title">SaaS &amp; UI/UX Localization</h3>
+            <p data-i18n="s2_desc">
+              Clean Arabic product microcopy, help centers, onboarding flows, and terminology glossaries tailored to MENA users.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="srv-num">03</div>
+            <h3 data-i18n="s3_title">RTL / BiDi Quality Assurance</h3>
+            <p data-i18n="s3_desc">
+              Systematic QA catching mixed-direction punctuation bugs, truncation, awkward machine translation, and tone inconsistencies.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="srv-num">04</div>
+            <h3 data-i18n="s4_title">Cultural Transcreation</h3>
+            <p data-i18n="s4_desc">
+              Adapting idioms, examples, currencies, and brand voice into Modern Standard Arabic or authentic Egyptian Arabic.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QA Standard / Why Us -->
+    <section id="standard" class="section">
+      <div class="container standard-box">
+        <div>
+          <span class="section-kicker" data-i18n="std_kicker">Our Edge</span>
+          <h2 data-i18n="std_title">Built on Structure, Clarity &amp; Real-World Tech Fluency</h2>
+          <p class="section-desc" data-i18n="std_desc">
+            Founded by Eman — combining 20+ years of English-language professional experience, Technical Support insight, Project Management discipline, and deep AI domain fluency.
+          </p>
+        </div>
+        <ul class="checklist">
+          <li data-i18n="chk_1">Consistent locked-term glossaries for AI, SaaS &amp; EdTech</li>
+          <li data-i18n="chk_2">Strict BiDi / RTL punctuation &amp; visual layout verification</li>
+          <li data-i18n="chk_3">Human-first pacing: written to be spoken and felt, not stiffly read</li>
+          <li data-i18n="chk_4">Ready for direct B2B teams and Global LSP vendor workflows</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <span class="section-kicker" data-i18n="cnt_kicker">Let's Work Together</span>
+        <h2 data-i18n="cnt_title">Ready to localize for Arabic audiences?</h2>
+        <p class="section-desc" data-i18n="cnt_desc">
+          Send a sample script, product URL, or video brief — and get a tailored localization plan or quick RTL audit.
+        </p>
+        <div class="contact-actions">
+          <a href="mailto:newfeatures.ai@proton.me" class="btn btn-primary" data-i18n="cnt_email">Email Syntac Studio</a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-i18n="cnt_linkedin">Connect on LinkedIn</a>
+        </div>
+        <p class="contact-note" data-i18n="cnt_note">
+          newfeatures.ai@proton.me
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 <strong>Syntac Studio</strong></span>
+      <span data-i18n="footer_tag">Arabic &amp; Egyptian Localization Studio</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
