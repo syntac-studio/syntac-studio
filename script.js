@@ -1,6 +1,6 @@
 // Paste your YouTube links (watch?v=..., youtu.be/..., or shorts/...) here:
 const YOUTUBE_LINKS = {
-  v1: "", // Introduction to AI Fluency
+  v1: "https://youtu.be/ZA0ePwqKepk", // Introduction to AI Fluency
   v2: "https://youtu.be/Qbbkr6-mufQ", // What Is AI?
   v3: "https://youtu.be/ahQkh0_020M", // Who Is Anthropic?
 };
@@ -65,6 +65,7 @@ const translations = {
       "End-to-end localization of visual metaphors, bilingual terminology frameworks, and multi-platform exports (16:9 YouTube & 9:16 Reels).",
     v_attr:
       "Educational adaptation based on open-licensed AI Fluency material (CC BY-NC-SA 4.0). Independent studio showcase.",
+    v_attr_own: "Original content by Syntac Studio. Not part of Anthropic's AI Fluency course.",
     srv_kicker: "Capabilities",
     srv_title: "What Syntac Studio Delivers",
     srv_desc:
@@ -95,6 +96,7 @@ const translations = {
       "Send a sample script, product URL, or video brief — and get a tailored localization plan or quick RTL audit.",
     cnt_email: "Email Syntac Studio",
     cnt_linkedin: "Connect on LinkedIn",
+    cnt_youtube: "Watch on YouTube",
     cnt_note: "newfeatures.ai@proton.me",
     footer_tag: "Arabic & Egyptian Localization Studio",
   },
@@ -128,6 +130,7 @@ const translations = {
       "توطين كامل للمفاهيم البصرية والمصطلحات الثنائية اللغة مع تجهيز نسخ مخصصة ليوتيوب (16:9) وإنستجرام ريلز (9:16).",
     v_attr:
       "عمل تعليمى مبنى على محتوى مرخص مفتوح المصدر (CC BY-NC-SA 4.0) — عرض مستقل لأعمال الاستوديو.",
+    v_attr_own: "محتوى أصلى من Syntac Studio، ومش جزء من كورس AI Fluency بتاع Anthropic.",
     srv_kicker: "الخدمات",
     srv_title: "ماذا يقدم Syntac Studio؟",
     srv_desc:
@@ -158,6 +161,7 @@ const translations = {
       "أرسل لنا عينة من السكريبت أو رابط المنتج أو الفكرة، وسنجهز لك خطة توطين أو مراجعة سريعة.",
     cnt_email: "راسل Syntac Studio",
     cnt_linkedin: "تواصل عبر LinkedIn",
+    cnt_youtube: "شاهد على YouTube",
     cnt_note: "newfeatures.ai@proton.me",
     footer_tag: "استوديو توطين عربى ومصرى",
   },
