@@ -97,7 +97,9 @@ const translations = {
     cnt_email: "Email Syntac Studio",
     cnt_linkedin: "Connect on LinkedIn",
     cnt_youtube: "Watch on YouTube",
-    cnt_note: "newfeatures.ai@proton.me",
+    cnt_instagram: "Follow on Instagram",
+    cnt_facebook: "Follow on Facebook",
+    cnt_note: "welcome@syntacstudio.com",
     footer_tag: "Arabic & Egyptian Localization Studio",
   },
   ar: {
@@ -162,7 +164,9 @@ const translations = {
     cnt_email: "راسل Syntac Studio",
     cnt_linkedin: "تواصل عبر LinkedIn",
     cnt_youtube: "شاهد على YouTube",
-    cnt_note: "newfeatures.ai@proton.me",
+    cnt_instagram: "تابعنا على Instagram",
+    cnt_facebook: "تابعنا على Facebook",
+    cnt_note: "welcome@syntacstudio.com",
     footer_tag: "استوديو توطين عربى ومصرى",
   },
 };
