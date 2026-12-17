@@ -2,7 +2,7 @@
 const YOUTUBE_LINKS = {
   v1: "https://youtu.be/ZA0ePwqKepk", // Introduction to AI Fluency
   v2: "https://youtu.be/Qbbkr6-mufQ", // What Is AI?
-  v3: "https://youtu.be/ahQkh0_020M", // Who Is Anthropic?
+  v3: "https://youtu.be/LEwpBJNRV3A", // Why Do We Need to Learn AI Fluency?
 };
 
 function extractYouTubeId(url) {
@@ -60,9 +60,9 @@ const translations = {
     v2_title: "What Is AI? — Explained in Arabic",
     v2_desc:
       "Complex technical concepts simplified for everyday Arabic learners through culturally familiar metaphors, balanced pacing, and crisp audio mixing.",
-    v3_title: "Who Is Anthropic? & AI Fluency",
+    v3_title: "Why Do We Need to Learn AI Fluency?",
     v3_desc:
-      "End-to-end localization of visual metaphors, bilingual terminology frameworks, and multi-platform exports (16:9 YouTube & 9:16 Reels).",
+      "Explains the three core ways to work with AI — Automation, Augmentation, and Agency — plus an Egyptian Arabic overview of the 4Ds framework.",
     v_attr:
       "Educational adaptation based on open-licensed AI Fluency material (CC BY-NC-SA 4.0). Independent studio showcase.",
     v_attr_own: "Original content by Syntac Studio. Not part of Anthropic's AI Fluency course.",
@@ -127,9 +127,9 @@ const translations = {
     v2_title: "ما هو الذكاء الإصطناعى؟ — شرح مبسط",
     v2_desc:
       "تبسيط المفاهيم التقنية المعقدة للمتعلم العربى باستخدام استعارات قريبة من الواقع وإيقاع صوتى متوازن ومريح.",
-    v3_title: "مين هى شركة Anthropic؟ وليه عملت كورس AI Fluency",
+    v3_title: "ليه محتاجين نتعلم نتعامل مع الذكاء الإصطناعى؟",
     v3_desc:
-      "توطين كامل للمفاهيم البصرية والمصطلحات الثنائية اللغة مع تجهيز نسخ مخصصة ليوتيوب (16:9) وإنستجرام ريلز (9:16).",
+      "شرح مبسط بالمصرى لطرق التعامل مع الذكاء الإصطناعى (Automation و Augmentation و Agency) مع نظرة شاملة على إطار الـ 4Ds.",
     v_attr:
       "عمل تعليمى مبنى على محتوى مرخص مفتوح المصدر (CC BY-NC-SA 4.0) — عرض مستقل لأعمال الاستوديو.",
     v_attr_own: "محتوى أصلى من Syntac Studio، ومش جزء من كورس AI Fluency بتاع Anthropic.",
@@ -171,7 +171,7 @@ const translations = {
   },
 };
 
-let currentLang = "en";
+let currentLang = document.documentElement.lang === "ar" ? "ar" : "en";
 const toggleBtn = document.getElementById("langToggle");
 
 function applyLanguage(lang) {
