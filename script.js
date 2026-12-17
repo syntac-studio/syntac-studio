@@ -62,7 +62,7 @@ const translations = {
       "Complex technical concepts simplified for everyday Arabic learners through culturally familiar metaphors, balanced pacing, and crisp audio mixing.",
     v3_title: "Why Do We Need to Learn AI Fluency?",
     v3_desc:
-      "Explains the three core ways to work with AI — Automation, Augmentation, and Agency — plus an Egyptian Arabic overview of the 4Ds framework.",
+      "Explains the three core ways to work with AI (Automation, Augmentation, and Agency), plus an Egyptian Arabic overview of the 4Ds framework.",
     v_attr:
       "Educational adaptation based on open-licensed AI Fluency material (CC BY-NC-SA 4.0). Independent studio showcase.",
     v_attr_own: "Original content by Syntac Studio. Not part of Anthropic's AI Fluency course.",
