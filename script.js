@@ -42,7 +42,7 @@ const translations = {
     nav_contact: "Contact",
     nav_cta: "Start a Project",
     hero_badge: "Arabic & Egyptian Localization Studio",
-    hero_title: "We build meaning across languages — not word-for-word translations.",
+    hero_title: "We build meaning across languages, not word-for-word translations.",
     hero_sub:
       "Syntac Studio helps global AI, EdTech, and SaaS teams reach Arabic audiences through natural video transcreation, culturally adapted UI/UX, and zero-defect RTL quality assurance.",
     hero_cta_work: "Watch Localized Samples",
@@ -53,11 +53,11 @@ const translations = {
     work_kicker: "Portfolio",
     work_title: "Localized Video Samples",
     work_desc:
-      "Full-cycle Arabic & Egyptian transcreation — script adaptation, on-screen RTL motion graphics, synced karaoke captions, and natural voiceover.",
+      "Full-cycle Arabic & Egyptian transcreation: script adaptation, on-screen RTL motion graphics, synced karaoke captions, and natural voiceover.",
     v1_title: "Introduction to AI Fluency",
     v1_desc:
       "Adapted an AI literacy course into natural Egyptian Arabic with localized mobile UI examples, bilingual key terms, and synchronized Arabic captions.",
-    v2_title: "What Is AI? — Explained in Arabic",
+    v2_title: "What Is AI? | Explained in Arabic",
     v2_desc:
       "Complex technical concepts simplified for everyday Arabic learners through culturally familiar metaphors, balanced pacing, and crisp audio mixing.",
     v3_title: "Why Do We Need to Learn AI Fluency?",
@@ -85,7 +85,7 @@ const translations = {
     std_kicker: "Our Edge",
     std_title: "Built on Structure, Clarity & Real-World Tech Fluency",
     std_desc:
-      "Founded by Eman — combining 20+ years of English-language professional experience, Technical Support insight, Project Management discipline, and deep AI domain fluency.",
+      "Founded by Eman, combining 14+ years of English-language professional experience, Technical Support insight, Project Management discipline, and deep AI domain fluency.",
     chk_1: "Consistent locked-term glossaries for AI, SaaS & EdTech",
     chk_2: "Strict BiDi / RTL punctuation & visual layout verification",
     chk_3: "Human-first pacing: written to be spoken and felt, not stiffly read",
@@ -93,7 +93,7 @@ const translations = {
     cnt_kicker: "Let's Work Together",
     cnt_title: "Ready to localize for Arabic audiences?",
     cnt_desc:
-      "Send a sample script, product URL, or video brief — and get a tailored localization plan or quick RTL audit.",
+      "Send a sample script, product URL, or video brief, and get a tailored localization plan or quick RTL audit.",
     cnt_email: "Email Syntac Studio",
     cnt_linkedin: "Connect on LinkedIn",
     cnt_youtube: "Watch on YouTube",
@@ -109,7 +109,7 @@ const translations = {
     nav_contact: "تواصل معنا",
     nav_cta: "ابدأ مشروعك",
     hero_badge: "استوديو توطين للمحتوى العربى والمصرى",
-    hero_title: "نبنى المعنى بين اللغات — لا مجرد ترجمة حرفية.",
+    hero_title: "نبنى المعنى بين اللغات، لا مجرد ترجمة حرفية.",
     hero_sub:
       "يساعد Syntac Studio شركات الذكاء الإصطناعى والتعليم والتقنية على الوصول للجمهور العربى عبر توطين الفيديوهات، تكييف واجهات الاستخدام، ومراجعة جودة الـ RTL بدقة عالية.",
     hero_cta_work: "شاهد نماذج الأعمال",
@@ -120,11 +120,11 @@ const translations = {
     work_kicker: "معرض الأعمال",
     work_title: "نماذج فيديوهات موطّنة",
     work_desc:
-      "توطين متكامل بالعربية والمصرية — صياغة السكريبت، تعريب المشاهد والواجهات على الشاشة، كابشن متزامن، وتعليق صوتى طبيعى.",
+      "توطين متكامل بالعربية والمصرية: صياغة السكريبت، تعريب المشاهد والواجهات على الشاشة، كابشن متزامن، وتعليق صوتى طبيعى.",
     v1_title: "مقدمة فى التعامل مع الذكاء الإصطناعى",
     v1_desc:
       "توطين محتوى تعليمى للعامية المصرية مع أمثلة يومية، تعريب واجهات الموبايل على الشاشة، وكابشن عربى متزامن مع الصوت.",
-    v2_title: "ما هو الذكاء الإصطناعى؟ — شرح مبسط",
+    v2_title: "ما هو الذكاء الإصطناعى؟ | شرح مبسط",
     v2_desc:
       "تبسيط المفاهيم التقنية المعقدة للمتعلم العربى باستخدام استعارات قريبة من الواقع وإيقاع صوتى متوازن ومريح.",
     v3_title: "ليه محتاجين نتعلم نتعامل مع الذكاء الإصطناعى؟",
@@ -152,7 +152,7 @@ const translations = {
     std_kicker: "ما يميزنا",
     std_title: "وضوح، منهجية، وفهم حقيقى للتقنية",
     std_desc:
-      "بقيادة إيمان — خبرة مهنية تتجاوز 20 عامًا بالإنجليزية، مع خلفية فى الدعم الفنى وإدارة المشاريع وفهم عميق لمجال الذكاء الإصطناعى.",
+      "بقيادة إيمان، بخبرة مهنية تتجاوز 14 عامًا بالإنجليزية، مع خلفية فى الدعم الفنى وإدارة المشاريع وفهم عميق لمجال الذكاء الإصطناعى.",
     chk_1: "قوائم مصطلحات ثابتة ومتسقة لمجالات AI و SaaS و EdTech",
     chk_2: "مراجعة صارمة لاتجاه النص (RTL / BiDi) وتنسيق الشاشة",
     chk_3: "إيقاع إنسانى طبيعى: نصوص تُقال وتُفهم بسلاسة لا كقراءة آلية",
