@@ -25,7 +25,12 @@ function mountYouTubeVideos() {
 
     const videoId = extractYouTubeId(url.trim());
     if (videoId) {
-      container.innerHTML = `<iframe src="https://www.youtube.com/embed/${videoId}?rel=0" title="Syntac Studio Localized Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+      const targetSrc = `https://www.youtube.com/embed/${videoId}?rel=0`;
+      const existingIframe = container.querySelector("iframe");
+      if (existingIframe && existingIframe.getAttribute("src") === targetSrc) {
+        return;
+      }
+      container.innerHTML = `<iframe src="${targetSrc}" title="Syntac Studio Localized Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
     } else if (!isLocal) {
       container.innerHTML = `<div class="video-placeholder"><span>Coming Soon on YouTube</span></div>`;
     }
