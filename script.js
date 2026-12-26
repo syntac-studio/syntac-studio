@@ -52,6 +52,11 @@ const translations = {
     metric_3: "Domain-Specialized",
     work_kicker: "Portfolio",
     work_title: "Localized Video Samples",
+    sc_kicker: "Showcase project",
+    sc_title: "AI Fluency in Egyptian Arabic",
+    sc_desc: "A 14-video course being adapted into natural Egyptian Arabic, with a short explanation and a practice exercise for every video. 3 videos are out now.",
+    sc_cta: "View the course page",
+    sc_attr: "Adapted from Anthropic's AI Fluency course (CC BY-NC-SA 4.0). Not made or endorsed by Anthropic.",
     work_desc:
       "Full-cycle Arabic & Egyptian transcreation: script adaptation, on-screen RTL motion graphics, synced karaoke captions, and natural voiceover.",
     v1_title: "Introduction to AI Fluency",
@@ -119,6 +124,11 @@ const translations = {
     metric_3: "تخصص فى التقنية والتعليم",
     work_kicker: "معرض الأعمال",
     work_title: "نماذج فيديوهات موطّنة",
+    sc_kicker: "مشروع متكامل",
+    sc_title: "كورس AI Fluency بالمصرى",
+    sc_desc: "كورس من ١٤ فيديو بنوطّنه بالعامية المصرية، وكل فيديو معاه شرح قصير وتمرين. ٣ فيديوهات نزلوا لحد دلوقتى.",
+    sc_cta: "شوفوا صفحة الكورس",
+    sc_attr: "مترجم ومعدّل من كورس AI Fluency بتاع Anthropic (CC BY-NC-SA 4.0)، ومش معمول ولا معتمد من Anthropic.",
     work_desc:
       "توطين متكامل بالعربية والمصرية: صياغة السكريبت، تعريب المشاهد والواجهات على الشاشة، كابشن متزامن، وتعليق صوتى طبيعى.",
     v1_title: "مقدمة فى التعامل مع الذكاء الإصطناعى",

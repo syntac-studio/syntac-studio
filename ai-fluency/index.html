@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كورس AI Fluency بالمصرى | Syntac Studio</title><meta name="description" content="كورس AI Fluency بالعامية المصرية: ١٤ فيديو بيشرحوا ازاى نتعامل مع الذكاء الإصطناعى بالـ 4Ds، مع شرح قصير وتمرين لكل فيديو. مترجم ومعدّل من كورس Anthropic برخصة CC BY-NC-SA 4.0.">
+<link rel="canonical" href="https://syntacstudio.com/ai-fluency/">
+<meta property="og:title" content="كورس AI Fluency بالمصرى | Syntac Studio">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://syntacstudio.com/ai-fluency/">
+<meta property="og:locale" content="ar_EG">
+<meta name="claude:search" content="سكتش لصفحة كورس بالعربى المصرى على موقع استوديو، فيها قايمة ١٤ فيديو مقسمة لأجزاء، كل فيديو بشرح قصير وتمرينه ولينك يوتيوب. Course page sketch: an Arabic right-to-left lesson list with a stick figure and an orange funnel character, white and orange colours, and a licence credit line.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141416);--ink:light-dark(#1d1d1f,#f2f2f0);--mute:light-dark(#6b6b70,#a3a3a8);--line:light-dark(#ececea,#2a2a2e);--soft:light-dark(#f6f6f4,#1d1d21);--or:#f17708;--ord:light-dark(#c95c00,#ff9a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Cairo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{width:min(1100px,100% - 32px);margin-inline:auto}
+.note{background:var(--ink);color:var(--bg);font-size:14px;text-align:center;padding:6px 12px}
+nav{border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:12px;padding:10px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none}
+.brand svg{width:44px;height:44px}
+nav .links{margin-inline-start:auto;display:flex;gap:18px;font-size:15px;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:var(--mute)}nav .links a:hover{color:var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:center;padding:40px 0 36px}
+.en{font-family:Inter,sans-serif;font-size:14px;color:var(--mute);display:block}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.2;margin:6px 0 14px;font-weight:800}
+.lead{font-size:19px;margin:0 0 22px;max-width:34em}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid var(--or)}
+.btn.p{background:var(--or);color:#1d1d1f}.btn.g{color:var(--ord)}
+.btn:focus-visible,.go:focus-visible,summary:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.prog{margin-top:26px;max-width:420px}
+.prog p{margin:0 0 6px;font-weight:700}
+.bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;width:21%;background:var(--or)}
+.pic{background:#f6f6f4;border-radius:28px;aspect-ratio:1/1;display:grid;place-items:center;padding:6%}
+.pic svg{width:100%;height:100%}
+.credit-s{font-size:14px;color:var(--mute);margin:16px 0 0}
+.skills{background:#1d1d1f;color:#f2f2f0;padding:44px 0}
+.skills h2,.lessons h2{font-size:clamp(26px,3.6vw,34px);margin:0 0 6px;line-height:1.3}
+.skills .sub{color:#b8b8bc;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.sk{background:#28282c;border-radius:18px;padding:20px}
+.sk .d{font-family:Inter,sans-serif;color:var(--or);font-weight:600;font-size:14px}
+.sk h4{font-size:24px;margin:2px 0 4px}.sk p{margin:0 0 10px}.sk small{color:#b8b8bc;font-size:14px}
+.lessons{padding:44px 0 20px}
+.lessons .cols{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:32px;align-items:start}
+.lessons .sub{color:var(--mute);margin:0 0 8px}
+h3{font-size:15px;color:var(--ord);margin:28px 0 8px;font-weight:700}
+.lesson{border-bottom:1px solid var(--line)}
+summary{list-style:none;display:flex;align-items:center;gap:14px;padding:12px 0;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+.tile{flex:none;width:62px;height:62px;border-radius:16px;background:var(--or);color:#1d1d1f;display:grid;place-items:center;font-size:26px;font-weight:800}
+.off .tile{background:var(--soft);color:var(--mute)}
+.tt{flex:1;display:flex;flex-direction:column}
+.t{font-weight:700;font-size:18px;line-height:1.45}
+.meta{font-size:14px;color:var(--mute)}
+.ph{color:var(--ord);font-weight:700}
+.go{flex:none;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;font-size:15px}
+.soon{flex:none;font-size:14px;color:var(--mute);padding:0 6px}
+.body{padding:0 76px 16px 0}
+.body p{margin:0 0 10px}
+.ex{background:var(--soft);border-radius:14px;padding:12px 16px;border-inline-start:4px solid var(--or)}
+.ex b{color:var(--ord)}.ex p{margin:2px 0 0}
+.none{color:var(--mute);font-size:15px}
+aside{position:sticky;top:20px;border:1px solid var(--line);border-radius:18px;padding:20px}
+aside h4{margin:0 0 4px;font-size:17px}aside p{margin:0 0 16px;color:var(--mute);font-size:15px}
+aside hr{border:0;border-top:1px solid var(--line);margin:0 0 16px}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:28px 0 40px;font-size:15px;color:var(--mute)}
+footer b{color:var(--ink)}
+footer p{max-width:62em;margin:0 0 10px}
+@media(max-width:820px){.hero .wrap,.lessons .cols{grid-template-columns:minmax(0,1fr)}.pic{max-width:360px;width:100%;margin-inline:auto;order:-1}aside{position:static}.body{padding-right:0}}
+@media(max-width:480px){.tile{width:48px;height:48px;font-size:21px;border-radius:12px}.t{font-size:16px}nav .links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="https://syntacstudio.com/ar.html"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#fff" stroke="#f17708" stroke-width="6"/><g transform="translate(-12 4) scale(.34)"><g transform="translate(150 320) rotate(6) scale(0.473)"><polyline points="0,-242 -62,-22" fill="none" stroke="#1d1d1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><polyline points="0,-242 75,-22" fill="none" stroke="#1d1d1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-85" cy="-14" rx="29" ry="14" fill="#1d1d1f"/><ellipse cx="98" cy="-14" rx="29" ry="14" fill="#1d1d1f"/><polyline points="0,-242 0,-412" fill="none" stroke="#1d1d1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><polyline points="0,-385 -97,-322 -37,-260" fill="none" stroke="#1d1d1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-37" cy="-260" r="18" fill="#1d1d1f"/><polyline points="0,-385 195.04173470320274,-369.1326042279888 113.49566490293827,-437.0909383059803" fill="none" stroke="#1d1d1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle cx="113.49566490293827" cy="-437.0909383059803" r="18" fill="#1d1d1f"/><circle cx="0" cy="-515" r="104" fill="#f6f6f4" stroke="#1d1d1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><line x1="-56" y1="-560" x2="-28" y2="-571" stroke="#1d1d1f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><line x1="20" y1="-567" x2="46" y2="-557" stroke="#1d1d1f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-32" cy="-520" rx="9" ry="13" fill="#1d1d1f"/><ellipse cx="30" cy="-515" rx="9" ry="13" fill="#1d1d1f"/><path d="M-34 -475 Q-3 -437 28 -475" fill="none" stroke="#1d1d1f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(270 310) scale(0.370)"><path d="M-195 -416 L195 -424 L48 -225 L-50 -225 Z" fill="#f07708"/><path d="M-195 -416 L-82 -419 L-112 -399 L-142 -403 L-170 -383 Z" fill="#e2690a"/><path d="M92 -424 L195 -426 L165 -385 Z" fill="#34566f"/><path d="M-135 -338 L-100 -345 L-50 -340 L0 -346 L55 -341 L122 -345 L108 -320 L55 -316 L0 -320 L-55 -312 L-115 -313 Z" fill="#f2a22f"/><path d="M-49 -226 L48 -226 L42 -3 L-38 0 Z" fill="#f07708"/><path d="M22 -220 L48 -226 L42 -3 L22 -5 Z" fill="#e2690a"/><path d="M-30 -196 L27 -200 L24 -170 L-26 -167 Z" fill="#f2a22f"/><line x1="-8" y1="-90" x2="-7" y2="-22" stroke="#fff" stroke-width="5" stroke-linecap="round"/><line x1="9" y1="-92" x2="10" y2="-24" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M-100 -470 Q-80 -482 -50 -476" fill="none" stroke="#3c5d78" stroke-width="7" stroke-linecap="round" stroke-dasharray="20 12"/><path d="M5 -470 Q28 -482 60 -476" fill="none" stroke="#3c5d78" stroke-width="7" stroke-linecap="round" stroke-dasharray="20 12"/><g class="eye"><circle cx="-44" cy="-367" r="12" fill="#34566f"/><circle cx="26" cy="-371" r="12" fill="#34566f"/></g><path d="M-27 -315 Q-6 -292 17 -317" fill="none" stroke="#34566f" stroke-width="6" stroke-linecap="round"/></g></g></svg><span>AI بالمصرى</span></a>
+<div class="links"><a href="#skills">هنتعلم إيه</a><a href="#lessons">الفيديوهات</a><a href="#credit">المصدر والرخصة</a><a href="https://syntacstudio.com/ar.html">Syntac Studio</a></div>
+</div></nav>
+
+<section class="hero"><div class="wrap">
+<div>
+<span class="en" dir="ltr">AI Fluency: Framework and foundations</span>
+<h1>ازاى نتعامل مع الذكاء الإصطناعى، بالمصرى</h1>
+<p class="lead">١٤ فيديو بيشرحوا الـ 4Ds خطوة بخطوة، عشان نستعمله صح، ومن غير ما نضيّع وقت، وبأخلاق وأمان. كل فيديو معاه شرح قصير وتمرين نجربه بنفسنا.</p>
+<div class="btns"><a class="btn p" href="https://youtu.be/ZA0ePwqKepk" target="_blank" rel="noopener">ابدأوا من أول فيديو</a><a class="btn g" href="https://www.youtube.com/@CoursesAI-BelMasry" target="_blank" rel="noopener">القناة على يوتيوب</a></div>
+<div class="prog"><p>٣ من ١٤ فيديو نزلوا</p><div class="bar"><i></i></div></div>
+<p class="credit-s">مترجم ومعدّل بالمصرى من كورس AI Fluency بتاع Anthropic، برخصة CC BY-NC-SA 4.0.</p>
+</div>
+<div class="pic"><svg viewBox="40 10 340 330" role="img" aria-label="الراجل والذكاء الإصطناعى جنب بعض"><g transform="translate(150 320) rotate(6) scale(0.473)"><polyline points="0,-242 -62,-22" fill="none" stroke="#1d1d1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><polyline points="0,-242 75,-22" fill="none" stroke="#1d1d1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-85" cy="-14" rx="29" ry="14" fill="#1d1d1f"/><ellipse cx="98" cy="-14" rx="29" ry="14" fill="#1d1d1f"/><polyline points="0,-242 0,-412" fill="none" stroke="#1d1d1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><polyline points="0,-385 -97,-322 -37,-260" fill="none" stroke="#1d1d1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-37" cy="-260" r="18" fill="#1d1d1f"/><polyline points="0,-385 195.04173470320274,-369.1326042279888 113.49566490293827,-437.0909383059803" fill="none" stroke="#1d1d1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle cx="113.49566490293827" cy="-437.0909383059803" r="18" fill="#1d1d1f"/><circle cx="0" cy="-515" r="104" fill="#f6f6f4" stroke="#1d1d1f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><line x1="-56" y1="-560" x2="-28" y2="-571" stroke="#1d1d1f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><line x1="20" y1="-567" x2="46" y2="-557" stroke="#1d1d1f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-32" cy="-520" rx="9" ry="13" fill="#1d1d1f"/><ellipse cx="30" cy="-515" rx="9" ry="13" fill="#1d1d1f"/><path d="M-34 -475 Q-3 -437 28 -475" fill="none" stroke="#1d1d1f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(270 310) scale(0.370)"><path d="M-195 -416 L195 -424 L48 -225 L-50 -225 Z" fill="#f07708"/><path d="M-195 -416 L-82 -419 L-112 -399 L-142 -403 L-170 -383 Z" fill="#e2690a"/><path d="M92 -424 L195 -426 L165 -385 Z" fill="#34566f"/><path d="M-135 -338 L-100 -345 L-50 -340 L0 -346 L55 -341 L122 -345 L108 -320 L55 -316 L0 -320 L-55 -312 L-115 -313 Z" fill="#f2a22f"/><path d="M-49 -226 L48 -226 L42 -3 L-38 0 Z" fill="#f07708"/><path d="M22 -220 L48 -226 L42 -3 L22 -5 Z" fill="#e2690a"/><path d="M-30 -196 L27 -200 L24 -170 L-26 -167 Z" fill="#f2a22f"/><line x1="-8" y1="-90" x2="-7" y2="-22" stroke="#fff" stroke-width="5" stroke-linecap="round"/><line x1="9" y1="-92" x2="10" y2="-24" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M-100 -470 Q-80 -482 -50 -476" fill="none" stroke="#3c5d78" stroke-width="7" stroke-linecap="round" stroke-dasharray="20 12"/><path d="M5 -470 Q28 -482 60 -476" fill="none" stroke="#3c5d78" stroke-width="7" stroke-linecap="round" stroke-dasharray="20 12"/><g class="eye"><circle cx="-44" cy="-367" r="12" fill="#34566f"/><circle cx="26" cy="-371" r="12" fill="#34566f"/></g><path d="M-27 -315 Q-6 -292 17 -317" fill="none" stroke="#34566f" stroke-width="6" stroke-linecap="round"/></g></svg></div>
+</div></section>
+
+<section class="skills" id="skills"><div class="wrap">
+<h2>الـ ٤ مهارات اللى هنتعلمها</h2>
+<p class="sub">كل مهارة ليها جزء فى الكورس، بفيديو شرح وتمرين.</p>
+<div class="grid"><div class="sk"><span class="d" dir="ltr">Delegation</span><h4>التفويض</h4><p>نقرر امته وازاى نستعمله.</p><small>فيديو ٦ و٧</small></div><div class="sk"><span class="d" dir="ltr">Description</span><h4>الوصف</h4><p>كلامنا معاه يبقى واضح.</p><small>فيديو ٨ و٩</small></div><div class="sk"><span class="d" dir="ltr">Discernment</span><h4>التمييز</h4><p>نحكم على اللى بيطلّعهولنا.</p><small>فيديو ١٠ و١١</small></div><div class="sk"><span class="d" dir="ltr">Diligence</span><h4>المسؤولية</h4><p>نبقى مسؤولين عن الشغل اللى عملناه معاه.</p><small>فيديو ١٢</small></div></div>
+</div></section>
+
+<section class="lessons" id="lessons"><div class="wrap cols">
+<div>
+<h2>الفيديوهات</h2>
+<p class="sub">ماشيين بالترتيب، أو ادخلوا على الفيديو اللى محتاجينه. دوسوا على أى فيديو تشوفوا شرحه وتمرينه.</p>
+<h3>البداية</h3><details class="lesson"><summary><span class="tile">١</span><span class="tt"><span class="t">مقدمة: ازاى نتعامل مع الذكاء الإصطناعى</span><span class="en" dir="ltr">Introduction to AI Fluency</span><span class="meta">فيديو ١ · فيديو + قراءة </span></span><a class="go" href="https://youtu.be/ZA0ePwqKepk" target="_blank" rel="noopener">اتفرجوا</a></summary><div class="body"><p>بنتعرف فيه الكورس ده عن إيه، وهنتعلم منه إيه، ومين ممكن يستفيد منه.</p><p class="none">مفيش تمرين فى الفيديو ده.</p></div></details><h3>نموذج التعامل مع الذكاء الإصطناعى</h3><details class="lesson"><summary><span class="tile">٢</span><span class="tt"><span class="t">ليه محتاجين نتعلم نتعامل مع الذكاء الإصطناعى؟</span><span class="en" dir="ltr">Why do we need AI Fluency?</span><span class="meta">فيديو ٢ · فيديو </span></span><a class="go" href="https://youtu.be/LEwpBJNRV3A" target="_blank" rel="noopener">اتفرجوا</a></summary><div class="body"><p>ليه بقينا محتاجين نعرف نتعامل معاه، والـ ٣ طرق اللى بنشتغل بيها معاه: Automation وAugmentation وAgency.</p><p class="none">مفيش تمرين فى الفيديو ده.</p></div></details><details class="lesson"><summary><span class="tile">٣</span><span class="tt"><span class="t">نموذج الـ 4Ds</span><span class="en" dir="ltr">The 4D Framework</span><span class="meta">فيديو ٣ · فيديو + قراءة </span></span><a class="go" href="https://www.youtube.com/watch?v=NOv6eYdqx9E" target="_blank" rel="noopener">اتفرجوا</a></summary><div class="body"><p>الـ ٤ مهارات الأساسية: التفويض، والوصف، والتمييز، والمسؤولية، وازاى بيكمّلوا بعض.</p><div class="ex"><b>التمرين</b><p>اتكلموا مع Claude عن حاجة بتحبوها وفاهمينها كويس، وخدوا بالكم الـ 4Ds ظهروا فين فى الكلام.</p></div></div></details><h3>يعنى إيه ذكاء اصطناعى توليدى؟</h3><details class="lesson off"><summary><span class="tile">٤</span><span class="tt"><span class="t">أساسيات الذكاء الإصطناعى التوليدى</span><span class="en" dir="ltr">Generative AI fundamentals</span><span class="meta">فيديو ٤ · فيديو </span></span><span class="soon">قريب</span></summary><div class="body"><p>يعنى إيه ذكاء اصطناعى توليدى، والموديلات دى بتتعلم وبتشتغل ازاى، من غير تعقيد.</p><p class="none">مفيش تمرين فى الفيديو ده.</p></div></details><details class="lesson off"><summary><span class="tile">٥</span><span class="tt"><span class="t">قدراته وإمكانياته، وحدوده</span><span class="en" dir="ltr">Capabilities & limitations</span><span class="meta">فيديو ٥ · فيديو + قراءة </span></span><span class="soon">قريب</span></summary><div class="body"><p>الذكاء الإصطناعى بيعمل إيه كويس، وبيغلط فين، وده بيفرق معانا ازاى واحنا بنقسّم الشغل.</p><p class="none">مفيش تمرين فى الفيديو ده.</p></div></details><h3>التفويض · Delegation</h3><details class="lesson off"><summary><span class="tile">٦</span><span class="tt"><span class="t">نظرة أقرب على التفويض</span><span class="en" dir="ltr">A closer look at Delegation</span><span class="meta">فيديو ٦ · فيديو + قراءة </span></span><span class="soon">قريب</span></summary><div class="body"><p>ازاى نقرر إيه اللى نعمله بنفسنا، وإيه اللى نسيبه للذكاء الإصطناعى، وإيه اللى نعمله سوا.</p><div class="ex"><b>التمرين</b><p>اختاروا مهمة صغيرة (إيميل، عرض، اجتماع) واطلبوا من Claude يقسّمها معاكم: إيه بتاعكم، وإيه بتاعه، وإيه اللى هتعملوه سوا.</p></div></div></details><details class="lesson off"><summary><span class="tile">٧</span><span class="tt"><span class="t">نخطط لمشروع ونقسّم شغله</span><span class="en" dir="ltr">Project planning and Delegation</span><span class="meta">فيديو ٧ · تمرين </span></span><span class="soon">قريب</span></summary><div class="body"><p>بنطبّق التفويض على مشروع حقيقى هنكمّل عليه لحد آخر الكورس.</p><div class="ex"><b>التمرين</b><p>اختاروا مشروع متوسط (حوالى ساعة شغل)، اكتبوا هدفه، وقسّموه لمهام: كل مهمة بتاعة مين؟ إنتوا، ولا الذكاء الإصطناعى، ولا الاتنين.</p></div></div></details><h3>الوصف · Description</h3><details class="lesson off"><summary><span class="tile">٨</span><span class="tt"><span class="t">نظرة أقرب على الوصف</span><span class="en" dir="ltr">A closer look at Description</span><span class="meta">فيديو ٨ · فيديو + قراءة </span></span><span class="soon">قريب</span></summary><div class="body"><p>ازاى نوصف للذكاء الإصطناعى اللى عايزينه بوضوح: النتيجة (Product)، والطريقة (Process)، والأسلوب (Performance).</p><div class="ex"><b>التمرين</b><p>اطلبوا من Claude أوامر وحشة، وصلّحوها بنفسكم بالأنواع التلاتة.</p></div></div></details><details class="lesson off"><summary><span class="tile">٩</span><span class="tt"><span class="t">طرق كتابة أوامر بتجيب نتيجة</span><span class="en" dir="ltr">Effective prompting techniques</span><span class="meta">فيديو ٩ · فيديو + قراءة </span></span><span class="soon">قريب</span></summary><div class="body"><p>طرق عملية نكتب بيها أوامر تجيب نتيجة أحسن.</p><div class="ex"><b>التمرين</b><p>اختبار مع Claude: ٤ أسئلة بتجاوبوها بكلامكم وتاخدوا عليها رأى مكتوب، ومراجعة لتمرين الأوامر الوحشة.</p></div></div></details><h3>التمييز · Discernment</h3><details class="lesson off"><summary><span class="tile">١٠</span><span class="tt"><span class="t">نظرة أقرب على التمييز</span><span class="en" dir="ltr">A closer look at Discernment</span><span class="meta">فيديو ١٠ · فيديو + قراءة </span></span><span class="soon">قريب</span></summary><div class="body"><p>ازاى نحكم على اللى الذكاء الإصطناعى بيطلّعه: النتيجة نفسها، وطريقة وصوله ليها، وأسلوبه معانا.</p><div class="ex"><b>التمرين</b><p>ارجعوا لموضوع بتحبوه، اطلبوا ٣ شروحات مختلفة، قيّموها بالأنواع التلاتة، وصلّحوا أضعف واحد سوا.</p></div></div></details><details class="lesson off"><summary><span class="tile">١١</span><span class="tt"><span class="t">لفّة الوصف والتمييز</span><span class="en" dir="ltr">The Description-Discernment loop</span><span class="meta">فيديو ١١ · تمرين </span></span><span class="soon">قريب</span></summary><div class="body"><p>لفّة بتتكرر: نوصف، نقيّم، نصلّح، ونعيد، لحد ما الشغل يخلص.</p><div class="ex"><b>التمرين</b><p>كمّلوا مشروع فيديو ٧ مع Claude بنفس اللفّة: وصف، تقييم، تصليح، وتكرار.</p></div></div></details><h3>المسؤولية · Diligence</h3><details class="lesson off"><summary><span class="tile">١٢</span><span class="tt"><span class="t">نظرة أقرب على المسؤولية</span><span class="en" dir="ltr">A closer look at Diligence</span><span class="meta">فيديو ١٢ · فيديو + قراءة </span></span><span class="soon">قريب</span></summary><div class="body"><p>إننا نبقى مسؤولين عن الشغل اللى عملناه بمساعدة الذكاء الإصطناعى، ونقدر نقف وراه.</p><div class="ex"><b>التمرين</b><p>اكتبوا مع Claude فقرة بتقول استعملتوا أنهى ذكاء اصطناعى، فى إيه، راجعتوا شغله ازاى، وإنكم مسؤولين عن النتيجة.</p></div></div></details><h3>الختام</h3><details class="lesson off"><summary><span class="tile">١٣</span><span class="tt"><span class="t">الختام</span><span class="en" dir="ltr">Conclusion</span><span class="meta">فيديو ١٣ · فيديو + قراءة </span></span><span class="soon">قريب</span></summary><div class="body"><p>بنلمّ الكورس كله، ونشوف الـ 4Ds بتدخل فى شغلنا ازاى.</p><div class="ex"><b>التمرين</b><p>اتكلموا مع Claude عن الكورس: الـ 4Ds بتدخل فى شغلكم ازاى، ومحتاجين تقوّوا إيه، وحلّلوا تمرين عملتوه.</p></div></div></details><h3>بعد الكورس</h3><details class="lesson off"><summary><span class="tile">١٤</span><span class="tt"><span class="t">أنشطة زيادة بعد الكورس</span><span class="en" dir="ltr">Additional activities</span><span class="meta">فيديو ١٤ · تمرين </span></span><span class="soon">قريب</span></summary><div class="body"><p>أنشطة اختيارية بعد الكورس، اختاروا اللى يناسبكم.</p><div class="ex"><b>التمرين</b><p>خطة شخصية تحددوا فيها هتقوّوا أنهى مهارة، أو مكتبة أوامر جاهزة للحاجات اللى بتعملوها كتير، أو سهرة ألعاب مع Claude (ألغاز، ٢٠ سؤال، حكاية بالدور).</p></div></div></details>
+</div>
+<aside>
+<h4>الكورس ده لمين؟</h4>
+<p>لأى حد عايز يشتغل مع الذكاء الإصطناعى بعقل، ومش محتاج خبرة قبل كده.</p>
+<hr>
+<h4>محتاجين إيه؟</h4>
+<p>حساب على أى مساعد ذكاء اصطناعى. حساب Claude المجانى كفاية، ومش لازم اشتراك.</p>
+<hr>
+<h4>التمارين</h4>
+<p>التمارين بتتعمل مع Claude أو أى مساعد تانى، وكلها ببلاش.</p>
+</aside>
+</div></section>
+
+<footer id="credit"><div class="wrap">
+<p><b>المصدر والرخصة.</b> الفيديوهات دى ترجمة وتعديل بالمصرى لكورس <a href="https://academy.claude.com/courses/ai-fluency-framework-foundations" target="_blank" rel="noopener" dir="ltr">AI Fluency: Framework and foundations</a> اللى عملته Anthropic. المحتوى الأصلى متاح برخصة <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener" dir="ltr">CC BY-NC-SA 4.0</a>، وترجمتنا متاحة بنفس الرخصة.</p>
+<p>Anthropic مش هى اللى عملت الترجمة دى، ومش معتمداها ولا مسؤولة عنها. المحتوى ده مجانى ومش للبيع.</p>
+<p>ترجمة وصوت ورسوم: Syntac Studio · 2026</p>
+</div></footer>
+</body>
+</html>
