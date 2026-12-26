@@ -25,12 +25,36 @@ function mountYouTubeVideos() {
 
     const videoId = extractYouTubeId(url.trim());
     if (videoId) {
-      const targetSrc = `https://www.youtube.com/embed/${videoId}?rel=0`;
-      const existingIframe = container.querySelector("iframe");
-      if (existingIframe && existingIframe.getAttribute("src") === targetSrc) {
-        return;
-      }
-      container.innerHTML = `<iframe src="${targetSrc}" title="Syntac Studio Localized Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+      const link = document.createElement("a");
+      link.className = "yt-thumb";
+      link.href = `https://www.youtube.com/watch?v=${videoId}`;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.setAttribute("aria-label", "Watch on YouTube (opens in a new tab)");
+
+      const img = document.createElement("img");
+      img.src = `https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`;
+      img.alt = "";
+      img.loading = "lazy";
+      const fallbackUrl = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+      let fellBack = false;
+      const useFallback = () => {
+        if (fellBack) return;
+        fellBack = true;
+        img.src = fallbackUrl;
+      };
+      img.addEventListener("error", useFallback, { once: true });
+      img.addEventListener("load", () => {
+        if (img.naturalWidth <= 120) useFallback();
+      }, { once: true });
+
+      const play = document.createElement("span");
+      play.className = "yt-play";
+      play.setAttribute("aria-hidden", "true");
+
+      link.appendChild(img);
+      link.appendChild(play);
+      container.replaceChildren(link);
     } else if (!isLocal) {
       container.innerHTML = `<div class="video-placeholder"><span>Coming Soon on YouTube</span></div>`;
     }
