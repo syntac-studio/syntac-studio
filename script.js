@@ -1,6 +1,6 @@
 // Paste your YouTube links (watch?v=..., youtu.be/..., or shorts/...) here:
 const YOUTUBE_LINKS = {
-  v1: "https://youtu.be/ZA0ePwqKepk", // Introduction to AI Fluency
+  v1: "https://youtu.be/NOv6eYdqx9E", // The 4D Framework
   v2: "https://youtu.be/Qbbkr6-mufQ", // What Is AI?
   v3: "https://youtu.be/LEwpBJNRV3A", // Why Do We Need to Learn AI Fluency?
 };
@@ -88,9 +88,9 @@ const translations = {
     sc_attr: "Adapted from Anthropic's AI Fluency course (CC BY-NC-SA 4.0). Not made or endorsed by Anthropic.",
     work_desc:
       "Full-cycle Arabic & Egyptian transcreation: script adaptation, on-screen RTL motion graphics, synced karaoke captions, and natural voiceover.",
-    v1_title: "Introduction to AI Fluency",
+    v1_title: "The 4D Framework | AI Fluency in Arabic",
     v1_desc:
-      "Adapted an AI literacy course into natural Egyptian Arabic with localized mobile UI examples, bilingual key terms, and synchronized Arabic captions.",
+      "Breaks down the 4 core AI Fluency skills (Delegation, Description, Discernment, and Diligence) in natural Egyptian Arabic with custom RTL motion graphics and synced captions.",
     v2_title: "What Is AI? | Explained in Arabic",
     v2_desc:
       "Complex technical concepts simplified for everyday Arabic learners through culturally familiar metaphors, balanced pacing, and crisp audio mixing.",
@@ -160,9 +160,9 @@ const translations = {
     sc_attr: "مترجم ومعدّل من كورس AI Fluency بتاع Anthropic (CC BY-NC-SA 4.0)، ومش معمول ولا معتمد من Anthropic.",
     work_desc:
       "توطين متكامل بالعربية والمصرية: صياغة السكريبت، تعريب المشاهد والواجهات على الشاشة، كابشن متزامن، وتعليق صوتى طبيعى.",
-    v1_title: "مقدمة فى التعامل مع الذكاء الإصطناعى",
+    v1_title: "نموذج الـ 4Ds للتعامل مع الذكاء الإصطناعى",
     v1_desc:
-      "توطين محتوى تعليمى للعامية المصرية مع أمثلة يومية، تعريب واجهات الموبايل على الشاشة، وكابشن عربى متزامن مع الصوت.",
+      "شرح بالمصرى لأربع مهارات أساسية فى التعامل مع الذكاء الإصطناعى (التفويض، الوصف، التمييز، والمسؤولية) مع موشن جرافيك عربى متناسق وكابشن متزامن.",
     v2_title: "ما هو الذكاء الإصطناعى؟ | شرح مبسط",
     v2_desc:
       "تبسيط المفاهيم التقنية المعقدة للمتعلم العربى باستخدام استعارات قريبة من الواقع وإيقاع صوتى متوازن ومريح.",
