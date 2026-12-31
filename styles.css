@@ -347,6 +347,10 @@ html[dir="rtl"] h3 {
   font-size: 0.78rem;
   color: #6b7280;
 }
+.attribution a {
+  color: inherit;
+  text-decoration: underline;
+}
 
 /* Services */
 .services-grid {

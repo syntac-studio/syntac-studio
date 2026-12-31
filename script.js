@@ -98,7 +98,8 @@ const translations = {
     v3_desc:
       "Explains the three core ways to work with AI (Automation, Augmentation, and Agency), plus an Egyptian Arabic overview of the 4Ds framework.",
     v_attr:
-      "Educational adaptation based on open-licensed AI Fluency material (CC BY-NC-SA 4.0). Independent studio showcase.",
+      "Adapted into Egyptian Arabic from Anthropic's AI Fluency course. Not made or endorsed by Anthropic.",
+    v_orig: "Original course by Anthropic",
     v_attr_own: "Original content by Syntac Studio. Not part of Anthropic's AI Fluency course.",
     srv_kicker: "Capabilities",
     srv_title: "What Syntac Studio Delivers",
@@ -170,7 +171,8 @@ const translations = {
     v3_desc:
       "شرح مبسط بالمصرى لطرق التعامل مع الذكاء الإصطناعى (Automation و Augmentation و Agency) مع نظرة شاملة على إطار الـ 4Ds.",
     v_attr:
-      "عمل تعليمى مبنى على محتوى مرخص مفتوح المصدر (CC BY-NC-SA 4.0) — عرض مستقل لأعمال الاستوديو.",
+      "مترجم ومعدّل بالمصرى من كورس AI Fluency بتاع Anthropic، ومش معمول ولا معتمد من Anthropic.",
+    v_orig: "الكورس الأصلى من Anthropic",
     v_attr_own: "محتوى أصلى من Syntac Studio، ومش جزء من كورس AI Fluency بتاع Anthropic.",
     srv_kicker: "الخدمات",
     srv_title: "ماذا يقدم Syntac Studio؟",
